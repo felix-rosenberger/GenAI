@@ -1,0 +1,10 @@
+**.env
+*.mp4
+*.mp3
+*.pdf
+*.pptx
+*.docx
+*jpg
+*.png
+RAG/Multimodal RAG/frames/
+RAG/RAG with OpenAI/images/
